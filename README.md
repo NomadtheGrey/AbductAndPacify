@@ -19,13 +19,26 @@ discontinued in 2018 — Visual Studio 2008-format solution files, and no
 archives inside Assets carry 2014 in their filenames (`Attachments_2014*`),
 which fits the same period.
 
-## What it appears to be
+## What it is
 
-The most developed project of the seven recovered today: an alien
-abduction game. Asset folders for an `Alien`, an `AlienSoldier`, an
-`AATruck` and backgrounds; 37 C# scripts; five scenes. Whatever
-"pacify" meant in the design, this one got furthest toward being a
-real game.
+A side-view alien invasion game, and the most fully realized design of
+the seven projects recovered today. You fly the UFO:
+
+- `UFOMove.cs` — the player: the saucer rides the Horizontal axis at a
+  set altitude, camera following, over a scrolling battlefield.
+- `AddUnits.cs` — an on-screen shop: spend score to deploy alien
+  soldiers, tanks, and fliers beneath the saucer. `BombSpawnPoint.cs`
+  handles the bombing.
+- Earth fights back with state-machine enemies: `TerranSoldier.cs`
+  cycles move → wait → shoot → wait; jets spawn and strafe
+  (`Jet.cs`, `Spawner.cs`); helicopters carry their own weapon script.
+- `PanicPerson.cs` — the civilians: each picks a direction and runs
+  for a random panic duration.
+- A shared damage layer (`TakeDamage`, `DoDamage`, `CauseExplosion`)
+  ties it together, with two third-party packs aboard: the Detonator
+  explosion framework and a SimpleParticlePack.
+
+Abduct from above, pacify what resists — the title is the design doc.
 
 494 files, ~114 MB — the largest of the set.
 
