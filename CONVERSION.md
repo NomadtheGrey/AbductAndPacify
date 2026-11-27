@@ -14,3 +14,5 @@ Rules of the transcription:
   noted here, with anything that was dropped or rewritten and why.
 - Done means: opens with zero console errors, the main scene plays,
   and a build runs.
+
+- 2026-11-27 (meta heal) - Generated .meta files with ORIGINAL Unity 4 GUIDs recovered from the Box Library `guidmapper` for 422/427 assets under the root copy's `Assets/` (5 without a recovered GUID: Assets/Alien, Assets/Alien/Alien Soldier Walk Cycle1.png, Assets/Alien/Alien Soldier Walk Cycle1_0.controller, Assets/Alien/Alien SoldierPrefab.prefab, Assets/Alien/AlienWalk.anim; 1 orphan guidmapper entry with no asset in the archive: Assets/Attachments_201428). Importer blocks are minimal defaults (folders: folderAsset, scripts: MonoImporter, textures/models/audio: default importer settings), so import settings revert to defaults on first import - the GUIDs are the heal. No .cs files touched, nothing under `old/` touched. To use: pull, delete the local `Library/` folder, reopen in Unity, and count healed vs still-Missing references.
